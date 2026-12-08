@@ -7,6 +7,7 @@ import {defineConfig} from 'vite';
 export default defineConfig(() => {
   return {
     plugins: [
+      base: 'school-management-system',
       react(),
       tailwindcss(),
       // Copies unbundled static assets (styles, js, src/assets) into dist/
